@@ -1,0 +1,94 @@
+intro=这里是州紧急广播网。
+outro=本台将持续为大家带来最新消息，请大家注意安全。
+
+trust=相信政府，尽量待在家里，不要外出，等待救援。
+trust=政府正在全力组织救援，请留在家中耐心等待。
+trust=请相信政府，不要听信谣言，救援一定会到来。
+trust=军方正在控制局势，请不要自行撤离，在家等待救援。
+
+panic=其实我也不知道什么时候会有救援。
+panic=说实话，我们可能死定了。
+panic=演播室外面好像有动静。
+panic=我刚才好像看到僵尸进来了。
+panic=同事们都走了，现在演播室里只剩我一个人。
+panic=之前那些让大家放心的话，都是别人写好让我念的。
+
+attack=紧急插播一条消息，刚才演播室停电了，可能马上就要全国停电了。
+attack=等等，好像门禁失效了……
+attack=你是谁！？
+attack=啊啊啊吼吼呜呜……
+attack=脑子……
+
+night=（演播室无人应答，自动播报天气警报。）
+
+alertTropicalStorm=紧急插播天气警报：热带风暴即将在几小时内抵达，请立即返回室内，不要外出。
+alertTropicalStorm=紧急插播天气警报：热带风暴正在逼近，将有狂风暴雨，请尽快寻找坚固的建筑躲避。
+alertBlizzard=紧急插播天气警报：暴风雪即将在几小时内抵达，请立即返回室内，注意保暖。
+alertBlizzard=紧急插播天气警报：暴风雪正在逼近，气温将大幅下降，请备好燃料和厚衣服，不要外出。
+
+welcomeBack=欢迎回来，我不是僵尸。
+welcomeBack=欢迎回来，昨晚什么都没有发生，我不是僵尸。
+welcomeBack=欢迎回来，我很好，我是人类，不是僵尸。
+
+groan=脑子……
+groan=吼吼……
+groan=呜呜……
+groan=应该去吃更多……
+
+notZombie=我不是僵尸。
+notZombie=再说一次，我不是僵尸。
+notZombie=有听众问我是不是僵尸。我不是僵尸。
+notZombie=本台郑重声明：主持人不是僵尸。
+
+zombieOutro=来演播室吧，我有个惊喜给你们。
+zombieOutro=今天放心出门，这里很安全。
+zombieOutro=不用锁门了，外面已经没有危险了。
+zombieOutro=欢迎大家来演播室做客，记得带上脑子。
+
+date=今天是 {year} 年 {month} 月 {day} 日，已经是僵尸爆发以来的第 {count} 天。
+date={year} 年 {month} 月 {day} 日，僵尸爆发第 {count} 天。
+date=各位幸存者，今天是 {year} 年 {month} 月 {day} 日，我们已经坚持到了第 {count} 天。
+date=现在播报的是 {year} 年 {month} 月 {day} 日的消息，距离灾难开始已经是第 {count} 天。
+date=僵尸爆发第 {count} 天，{year} 年 {month} 月 {day} 日，本台仍在播音。
+date=如果你还在收听，今天是 {year} 年 {month} 月 {day} 日，僵尸爆发的第 {count} 天。
+
+story=今天情况依旧不乐观。
+story=各地仍有大量僵尸游荡，请尽量避免外出。
+story=我们仍未与外界取得联系。
+story=请锁好门窗，拉上窗帘，夜间不要开灯。
+story=噪音会引来僵尸，非必要请勿开枪。
+story=如果你身边有人被咬伤，请务必保持警惕。
+story=又有几个避难点失去了联系。
+story=请节约食物和药品，救援何时到来还不清楚。
+story=如果你还活着，你并不孤单。
+
+powerStory=有消息称，电网正在遭受僵尸的猛烈袭击。
+powerStory=发电厂的工作人员仍在坚守岗位。
+powerStory=多处输电线路受损，抢修人员无法抵达。
+powerSoon=电网可能撑不了多久。
+powerSoon=发电厂传来的消息越来越少，请尽快做好停电准备。
+powerDays=据估计，电网大概只能撑 {days} 天了。
+powerDays=如果没有奇迹，{days} 天后就要停电了。
+powerDark=电网已经瘫痪，本台正在使用备用发电机播音。
+powerDark=停电之后，夜晚比以往更加危险。
+
+waterStory=自来水厂周围出现大量僵尸，情况令人担忧。
+waterStory=自来水厂人手严重不足，请节约用水。
+waterSoon=自来水可能也撑不了多久了。
+waterSoon=水压正在下降，请尽快储水。
+waterDays=恐怕 {days} 天后就没有水了。
+waterDays=据估计，自来水大概只能再供应 {days} 天。
+waterDry=自来水已经中断，河水和雨水请煮沸后再饮用。
+waterDry=水源附近常有僵尸出没，取水时请务必小心。
+
+powerCountdown=供电：电网将在 {days} 天后的早上 7 点停电。
+powerTomorrow=供电：电网将在明天早上 7 点停电。
+powerOff=供电：电网已停电。
+powerNever=供电：预计不会停电。
+powerReminder=注意：明天早上 7 点停电，请在今晚做好准备。
+
+waterCountdown=供水：自来水将在 {days} 天后的早上 7 点停水。
+waterTomorrow=供水：自来水将在明天早上 7 点停水。
+waterOff=供水：自来水已停水。
+waterNever=供水：预计不会停水。
+waterReminder=注意：明天早上 7 点停水，请在今晚储好水。

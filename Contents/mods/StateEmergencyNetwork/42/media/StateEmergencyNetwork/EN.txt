@@ -1,0 +1,94 @@
+intro=This is the State Emergency Network.
+outro=We will keep bringing you the latest news. Please stay safe.
+
+trust=Trust the government. Stay at home, do not go outside, and wait for rescue.
+trust=The government is doing all it can to organise a rescue. Please wait at home.
+trust=Trust the government and ignore the rumours. Rescue will come.
+trust=The military is getting things under control. Do not leave on your own. Wait at home for rescue.
+
+panic=Actually, I do not know when rescue will come either.
+panic=Honestly, we are probably done for.
+panic=I think something is moving outside the studio.
+panic=I think I just saw a zombie come in.
+panic=Everyone else has left. I am alone in the studio now.
+panic=All those comforting words were written for me to read out.
+
+attack=We interrupt with urgent news. The studio just lost power. The whole country may go dark any moment.
+attack=Wait, I think the door lock has failed...
+attack=Who are you!?
+attack=Aaaargh... grrr... uuugh...
+attack=Brains...
+
+night=(No answer from the studio. Automatic weather alert.)
+
+alertTropicalStorm=WEATHER ALERT: a tropical storm arrives within hours. Go indoors now and stay there.
+alertTropicalStorm=WEATHER ALERT: a tropical storm is closing in, with violent wind and rain. Find a solid building.
+alertBlizzard=WEATHER ALERT: a blizzard arrives within hours. Go indoors now and keep warm.
+alertBlizzard=WEATHER ALERT: a blizzard is closing in and it will get much colder. Prepare fuel and warm clothes. Stay indoors.
+
+welcomeBack=Welcome back. I am not a zombie.
+welcomeBack=Welcome back. Nothing happened last night. I am not a zombie.
+welcomeBack=Welcome back. I am fine. I am a human, not a zombie.
+
+groan=Brains...
+groan=Grrr...
+groan=Uuugh...
+groan=Should go and eat more...
+
+notZombie=I am not a zombie.
+notZombie=Once again, I am not a zombie.
+notZombie=Listeners have asked if I am a zombie. I am not a zombie.
+notZombie=An official statement: your host is not a zombie.
+
+zombieOutro=Come to the studio. I have a surprise for you.
+zombieOutro=Feel free to go outside today. It is very safe here.
+zombieOutro=No need to lock your doors any more. The danger outside is over.
+zombieOutro=Everyone is welcome at the studio. Remember to bring your brains.
+
+date=Today is {monthName} {day}, {year}, day {count} since the outbreak began.
+date={monthName} {day}, {year}. Day {count} of the zombie outbreak.
+date=Survivors, today is {monthName} {day}, {year}. We have made it to day {count}.
+date=This is the news for {monthName} {day}, {year}, day {count} of the disaster.
+date=Day {count} of the outbreak, {monthName} {day}, {year}, and we are still on the air.
+date=If you are still listening, it is {monthName} {day}, {year}, day {count} of the outbreak.
+
+story=The situation is still not looking good today.
+story=Large numbers of zombies still roam the area. Avoid going outside.
+story=We still have no contact with the outside world.
+story=Lock your doors, close your curtains and keep the lights off at night.
+story=Noise attracts zombies. Do not fire a gun unless you have to.
+story=If someone near you has been bitten, stay alert.
+story=We have lost contact with several more shelters.
+story=Save your food and medicine. We do not know when help will come.
+story=If you are still alive, you are not alone.
+
+powerStory=Reports say the power grid is under heavy attack by zombies.
+powerStory=Power plant staff are still at their posts.
+powerStory=Many power lines are damaged, and repair crews cannot reach them.
+powerSoon=The grid may not hold much longer.
+powerSoon=We hear less and less from the power plant. Get ready for a blackout.
+powerDays=The grid can probably hold for only {days} more days.
+powerDays=Without a miracle, the power will be gone in {days} days.
+powerDark=The grid has collapsed. This station is running on a backup generator.
+powerDark=Without power, the nights are more dangerous than ever.
+
+waterStory=Large numbers of zombies are gathering around the waterworks.
+waterStory=The waterworks is badly short of staff. Please save water.
+waterSoon=The water supply may not last much longer either.
+waterSoon=Water pressure is dropping. Store water as soon as you can.
+waterDays=We fear there will be no water in {days} days.
+waterDays=The mains can probably supply water for only {days} more days.
+waterDry=The mains are dry. Boil river water and rainwater before you drink it.
+waterDry=Zombies are often seen near open water. Be careful when you collect it.
+
+powerCountdown=Power: the grid shuts down in {days} days, at 7 AM.
+powerTomorrow=Power: the grid shuts down tomorrow at 7 AM.
+powerOff=Power: the grid is down.
+powerNever=Power: no shutdown is expected.
+powerReminder=ATTENTION: the power goes out tomorrow at 7 AM. Prepare tonight.
+
+waterCountdown=Water: the mains shut off in {days} days, at 7 AM.
+waterTomorrow=Water: the mains shut off tomorrow at 7 AM.
+waterOff=Water: the mains are off.
+waterNever=Water: no shut-off is expected.
+waterReminder=ATTENTION: the water goes off tomorrow at 7 AM. Fill your containers tonight.
