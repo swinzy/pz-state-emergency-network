@@ -12,7 +12,11 @@
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863207125"><img src="https://img.shields.io/badge/Steam_%E5%88%9B%E6%84%8F%E5%B7%A5%E5%9D%8A-%E8%AE%A2%E9%98%85-2a475e?style=for-the-badge" alt="Steam 创意工坊: 订阅"></a>
 </p>
 
+## 用收音机或电视收听每日停电停水倒计时，以及天气预报和紧急天气预警。
+
 呜呜……人类……听收音机……
+
+## 内含独家剧情。
 
 吼吼……新电台。State Emergency Network，州紧急广播网。盒子里有声音说话。闻起来……好香。不对。闻起来……有用。
 

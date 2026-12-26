@@ -12,7 +12,11 @@
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863207125"><img src="https://img.shields.io/badge/Steam_Workshop-Subscribe-2a475e?style=for-the-badge" alt="Steam Workshop: Subscribe"></a>
 </p>
 
+## Get a daily countdown to the power and water shut-off, plus weather forecasts and emergency warnings, on radio and TV.
+
 Uuugh... humans... listen to radio...
+
+## Also includes an original story.
 
 Grrr... new station. State Emergency Network. Voice in box talk. Smell... delicious. No, wait. Smell USEFUL.
 
