@@ -1,7 +1,8 @@
 # State Emergency Network
 
 <p align="center">
-  <a href="README.zh-CN.md">简体中文</a>
+  <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="README.uk.md">Українська</a>
 </p>
 
 <p align="center">

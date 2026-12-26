@@ -1,7 +1,8 @@
-# State Emergency Network
+# 州紧急广播网 | State Emergency Network
 
 <p align="center">
-  <a href="README.md">English</a>
+  <a href="README.md">English</a> ·
+  <a href="README.uk.md">Українська</a>
 </p>
 
 <p align="center">
