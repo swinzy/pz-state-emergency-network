@@ -1,5 +1,6 @@
 require "radio/ISWeatherChannel"
 require "StateEmergencyNetworkTV"
+require "radio/StateEmergencyNetworkPlaces"
 
 local MOD_ID = "StateEmergencyNetwork"
 local CHANNEL_NAME = "State Emergency Network"
@@ -44,6 +45,19 @@ local SEVERE_STAGES = {
 }
 -- The alert airs once, at most this many hours before the weather arrives.
 local ALERT_HOURS = 3
+
+-- A crash is first reported in the next full hour, not in the one in which it
+-- happens: the game may handle both in the same moment, in any order.
+local CRASH_MIN_AGE_HOURS = 0.05
+
+-- Text keys for each phase. During the night nobody is in the studio.
+local CRASH_KEYS = {
+    [PHASE_NORMAL] = { report = "crashNormal", remark = "crashNormalRemark" },
+    [PHASE_PANIC] = { report = "crashPanic", remark = "crashPanicRemark" },
+    [PHASE_ATTACK] = { report = "crashPanic", remark = "crashPanicRemark" },
+    [PHASE_FIRST_DAY] = { report = "crashFirstDay", remark = "crashFirstDayRemark" },
+    [PHASE_ZOMBIE] = { report = "crashZombie", remark = "crashZombieRemark" },
+}
 
 local MONTH_NAMES = {
     "January", "February", "March", "April", "May", "June",
@@ -211,6 +225,73 @@ local function getWeatherAlert()
     return nil
 end
 
+-- The crashes that are still to be reported, oldest first. Saved with the world.
+local function getCrashes()
+    local data = ModData.getOrCreate(MOD_ID)
+    data.crashes = data.crashes or {}
+    return data.crashes
+end
+
+-- Other mods announce a crash with these events, see OpenSupplies. Only
+-- "announce" counts, so that the station knows no more than its listeners.
+local function onCrash(event)
+    if isClient() or event.announce ~= "crash" then
+        return
+    end
+    table.insert(getCrashes(), { id = event.id, x = event.x, y = event.y, worldHours = event.worldHours })
+end
+
+local function onCrashCancelled(event)
+    if isClient() or event.announce ~= "crash" then
+        return
+    end
+    local crashes = getCrashes()
+    for i = #crashes, 1, -1 do
+        if crashes[i].id == event.id then
+            table.remove(crashes, i)
+        end
+    end
+end
+
+-- Returns the crashes to report now: those that were not on the air yet, and
+-- those to repeat. Every crash airs in the next programme and once more in the
+-- morning, after which it is forgotten.
+local function takeCrashes(hour, phase)
+    local new, repeated = {}, {}
+    -- The host is back for the morning programme, an hour after the power goes.
+    if phase == PHASE_NIGHT or (phase == PHASE_FIRST_DAY and hour == SHUT_HOUR) then
+        return new, repeated
+    end
+    local isMorning = hour == MORNING_HOUR
+    local crashes = getCrashes()
+    local now = getGameTime():getWorldAgeHours()
+    local i = 1
+    while i <= #crashes do
+        local crash = crashes[i]
+        local isDue = now - crash.worldHours >= CRASH_MIN_AGE_HOURS
+        if isDue and not crash.hasAired then
+            table.insert(new, crash)
+        elseif isDue and isMorning then
+            table.insert(repeated, crash)
+        end
+        if isDue and isMorning then
+            table.remove(crashes, i)
+        else
+            crash.hasAired = isDue
+            i = i + 1
+        end
+    end
+    return new, repeated
+end
+
+local function getAreaText(x, y)
+    local area, town, direction = StateEmergencyNetworkPlaces.describe(x, y)
+    return pickText(area, {
+        town = town and pickText(town),
+        direction = direction and pickText(direction),
+    })
+end
+
 -- Returns the programme for this hour, or nil if nothing is due. The weather
 -- comes late: on short days the next hour can cut a long programme off.
 local function createBroadcast(hour)
@@ -225,12 +306,13 @@ local function createBroadcast(hour)
     local remindWater = isEvening and getDaysLeft(waterShutDay, worldAge) == 1
 
     local alert = getWeatherAlert()
+    local phase = getPhase(hour, powerShutDay, worldAge)
+    local newCrashes, repeatedCrashes = takeCrashes(hour, phase)
 
-    if not (isMorning or remindPower or remindWater or alert) then
+    if not (isMorning or remindPower or remindWater or alert or #newCrashes > 0) then
         return nil
     end
 
-    local phase = getPhase(hour, powerShutDay, worldAge)
     local broadcast = RadioBroadCast.new("SEN-" .. tostring(ZombRand(100000, 999999)), -1, -1)
 
     local function say(key, color)
@@ -242,16 +324,37 @@ local function createBroadcast(hour)
         end
     end
 
+    local function reportCrashes()
+        if #newCrashes + #repeatedCrashes == 0 then
+            return
+        end
+        local keys = CRASH_KEYS[phase]
+        local function report(introKey, crashes)
+            if #crashes > 0 then
+                say(introKey, COLOR_ALERT)
+            end
+            for _, crash in ipairs(crashes) do
+                addLine(broadcast, pickText(keys.report, { area = getAreaText(crash.x, crash.y) }), COLOR_ALERT)
+            end
+        end
+        report("crashRepeat", repeatedCrashes)
+        report("crashNew", newCrashes)
+        say(keys.remark, COLOR_WEATHER)
+    end
+
     if phase == PHASE_NIGHT then
         say("night", COLOR_WEATHER)
         say(alert, COLOR_ALERT)
         return broadcast
     end
 
-    -- An alert on its own is short.
+    -- An alert or a crash on its own is short.
     if not (isMorning or remindPower or remindWater) then
         say("intro", COLOR_WEATHER)
-        say(alert, COLOR_ALERT)
+        if alert then
+            say(alert, COLOR_ALERT)
+        end
+        reportCrashes()
         groan()
         say(phase == PHASE_ZOMBIE and "zombieOutro" or "outro", COLOR_WEATHER)
         return broadcast
@@ -262,6 +365,7 @@ local function createBroadcast(hour)
     if alert then
         say(alert, COLOR_ALERT)
     end
+    reportCrashes()
     groan()
     say("story", COLOR_STORY)
     if phase == PHASE_ZOMBIE then
@@ -393,6 +497,12 @@ local function onEveryHour()
         channel:setAiringBroadcast(broadcast)
     end
 end
+
+-- Adding events that exist already does nothing, so the order of mods is free.
+LuaEventManager.AddEvent("OnOpenSuppliesStarted")
+LuaEventManager.AddEvent("OnOpenSuppliesCancelled")
+Events.OnOpenSuppliesStarted.Add(onCrash)
+Events.OnOpenSuppliesCancelled.Add(onCrashCancelled)
 
 Events.OnLoadRadioScripts.Add(onLoadRadioScripts)
 Events.EveryHours.Add(onEveryHour)

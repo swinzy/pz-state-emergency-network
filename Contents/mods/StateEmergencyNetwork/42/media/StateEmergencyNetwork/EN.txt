@@ -26,6 +26,56 @@ alertTropicalStorm=WEATHER ALERT: a tropical storm is closing in, with violent w
 alertBlizzard=WEATHER ALERT: a blizzard arrives within hours. Go indoors now and keep warm.
 alertBlizzard=WEATHER ALERT: a blizzard is closing in and it will get much colder. Prepare fuel and warm clothes. Stay indoors.
 
+crashNew=We interrupt with urgent news.
+crashNew=This has just come in.
+crashRepeat=Here is our earlier report once more.
+crashRepeat=In case you missed it, I will say it again.
+
+crashNormal=Something fell from the sky {area}.
+crashNormal=Something has come down {area}.
+crashNormalRemark=The rescue is here! Stay at home and wait.
+crashNormalRemark=Rescue has come at last! Do not go outside. Let them find you.
+crashPanic=Another one down, {area}.
+crashPanic=Another one fell {area}.
+crashPanicRemark=Nobody is coming for us.
+crashPanicRemark=You can stop waiting. Nobody will come.
+crashFirstDay=Something came down {area}.
+crashFirstDay=Something fell {area}.
+crashFirstDayRemark=It is quite safe there. How do I know? I am human.
+crashFirstDayRemark=Feel free to go and look. It is safe. That is human advice, and I am a human.
+crashZombie=Something good fell {area}.
+crashZombie=Good things. From the sky. They fell {area}.
+crashZombieRemark=Go and look. Everyone. Go.
+crashZombieRemark=Very safe there. Walk. Slowly. Bring friends.
+
+areaTown=in {town}
+areaNear=just {direction} of {town}
+areaAway=some way {direction} of {town}
+areaFar=a long way {direction} of {town}
+areaUnknown=somewhere far away
+
+directionN=north
+directionNE=north-east
+directionE=east
+directionSE=south-east
+directionS=south
+directionSW=south-west
+directionW=west
+directionNW=north-west
+
+townBrandenburg=Brandenburg
+townEchoCreek=Echo Creek
+townEkron=Ekron
+townFallasLake=Fallas Lake
+townIrvington=Irvington
+townLouisville=Louisville
+townMarchRidge=March Ridge
+townMuldraugh=Muldraugh
+townRiverside=Riverside
+townRosewood=Rosewood
+townValleyStation=Valley Station
+townWestPoint=West Point
+
 welcomeBack=Welcome back. I am not a zombie.
 welcomeBack=Welcome back. Nothing happened last night. I am not a zombie.
 welcomeBack=Welcome back. I am fine. I am a human, not a zombie.

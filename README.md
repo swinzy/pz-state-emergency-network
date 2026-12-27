@@ -27,6 +27,7 @@ Grrr... new station. State Emergency Network. Voice in box talk. Smell... delici
 - **Countdown.** Every morning, 8 AM. How many days until power go. How many days until water go. We count too. We patient.
 - **Reminder.** 8 PM, evening before lights go out or water stop. Fill bathtub. Wash well. Please.
 - **Weather alert.** Any hour. Only when very bad storm or blizzard come. Human hide inside then. We know where.
+- **Thing from sky.** With mod Supplies4Us. Thing fall down, voice say where in next full hour. And again 8 AM. Go look. We come too.
 - **News.** What day it is. How bad it is. Is bad. Is very good.
 
 ## How human listen

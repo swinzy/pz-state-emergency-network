@@ -3,5 +3,5 @@ id=StateEmergencyNetwork
 description=Adds a radio station with weather forecasts and a countdown to the power and water shut-off.
 poster=poster.png
 icon=icon.png
-modversion=0.2.1
+modversion=0.3.0
 versionMin=42.23.0
