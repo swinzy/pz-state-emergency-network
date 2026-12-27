@@ -27,7 +27,7 @@ Grrr... new station. State Emergency Network. Voice in box talk. Smell... delici
 - **Countdown.** Every morning, 8 AM. How many days until power go. How many days until water go. We count too. We patient.
 - **Reminder.** 8 PM, evening before lights go out or water stop. Fill bathtub. Wash well. Please.
 - **Weather alert.** Any hour. Only when very bad storm or blizzard come. Human hide inside then. We know where.
-- **Thing from sky.** With mod Supplies4Us. Thing fall down, voice say where in next full hour. And again 8 AM. Go look. We come too.
+- **Thing from sky.** Only with mod [Supplies4Us](https://steamcommunity.com/sharedfiles/filedetails/?id=3864607331). No have? Voice still say all other things. Thing fall down, voice say where in next full hour. And again 8 AM. Go look. We come too.
 - **News.** What day it is. How bad it is. Is bad. Is very good.
 
 ## How human listen
@@ -55,6 +55,8 @@ Me not zombie. But now you can see how studio work. Source code here: [github.co
 
 - The frequency and hours are constants at the top of `42/media/lua/server/radio/StateEmergencyNetwork.lua`.
 - The station's texts are in `42/media/StateEmergencyNetwork/<language>.txt` (UTF-8, `key=text`). Several lines with the same key are variants, and one is picked at random, except `attack`, whose lines are all aired in order. Missing keys fall back to English. **Spoilers inside.**
+- Crashes come from the event `OnOpenSuppliesStarted` of [OpenSupplies](https://steamcommunity.com/sharedfiles/filedetails/?id=3864604039), when its `announce` is `"crash"`. Any story mod for OpenSupplies can use it, and this mod needs neither.
+- The towns, and the distances for "near" and "far", are in `42/media/lua/server/radio/StateEmergencyNetworkPlaces.lua`. Places on other maps are only reported as far away.
 - `lua tests/tv_channel_list.lua <game media folder>` checks the TV channel list against the game's own window code.
 
 ## Links
