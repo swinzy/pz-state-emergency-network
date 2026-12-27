@@ -47,7 +47,7 @@
 
 好了，人类，出门吧。去找收音机。我们等你……呜呜……
 
-我不是僵尸，但是你现在可以看到演播室如何运作了，源码在：[github.com/swinzy/pz-state-emergency-network](https://github.com/swinzy/pz-state-emergency-network)。许可证：[MIT](LICENSE)。
+我不是僵尸，但是你现在可以看到演播室如何运作了，源码在：[github.com/swinzy/pz-state-emergency-network](https://github.com/swinzy/pz-state-emergency-network)。许可证：[MIT](LICENSE)。图片不算。图片是我们的：[LICENSE-ARTWORK.md](LICENSE-ARTWORK.md)。
 
 ---
 

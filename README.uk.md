@@ -47,7 +47,7 @@
 
 А тепер іти надвір, людино. Шукати радіо. Ми чекати... уууг...
 
-Я не зомбі. Але тепер ви можете побачити, як працює студія. Вихідний код тут: [github.com/swinzy/pz-state-emergency-network](https://github.com/swinzy/pz-state-emergency-network). Ліцензія: [MIT](LICENSE).
+Я не зомбі. Але тепер ви можете побачити, як працює студія. Вихідний код тут: [github.com/swinzy/pz-state-emergency-network](https://github.com/swinzy/pz-state-emergency-network). Ліцензія: [MIT](LICENSE). Картинки ні. Картинки наші: [LICENSE-ARTWORK.md](LICENSE-ARTWORK.md).
 
 ---
 

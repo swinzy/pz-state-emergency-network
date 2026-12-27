@@ -47,7 +47,7 @@ Grrr... new station. State Emergency Network. Voice in box talk. Smell... delici
 
 Now go outside, human. Find radio. We wait... uuugh...
 
-Me not zombie. But now you can see how studio work. Source code here: [github.com/swinzy/pz-state-emergency-network](https://github.com/swinzy/pz-state-emergency-network). Licence: [MIT](LICENSE).
+Me not zombie. But now you can see how studio work. Source code here: [github.com/swinzy/pz-state-emergency-network](https://github.com/swinzy/pz-state-emergency-network). Licence: [MIT](LICENSE). Pictures not. Pictures ours: [LICENSE-ARTWORK.md](LICENSE-ARTWORK.md).
 
 ---
 
